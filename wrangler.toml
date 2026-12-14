@@ -1,0 +1,20 @@
+name = "scampagnando-commenti"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+# Domini da cui il sito può chiamare l'API (separati da virgola, senza / finale)
+ALLOWED_ORIGINS = "https://IL-TUO-DOMINIO.it"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "scampagnando-commenti"
+database_id = "INCOLLA-QUI-L-ID-DOPO-d1-create"
+
+[[r2_buckets]]
+binding = "FOTO"
+bucket_name = "scampagnando-foto"
+
+# Segreti (non vanno in questo file):
+#   npx wrangler secret put ADMIN_TOKEN
+#   npx wrangler secret put TURNSTILE_SECRET
