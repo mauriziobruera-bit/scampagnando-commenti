@@ -4,12 +4,12 @@ compatibility_date = "2026-12-01"
 
 [vars]
 # Domini da cui il sito può chiamare l'API (separati da virgola, senza / finale)
-ALLOWED_ORIGINS = "https://IL-TUO-DOMINIO.it"
+ALLOWED_ORIGINS = "https://scampagnando.it"
 
 [[d1_databases]]
 binding = "DB"
 database_name = "scampagnando-commenti"
-database_id = "INCOLLA-QUI-L-ID-DOPO-d1-create"
+database_id = "428154c2-9fd5-4c50-95e2-d2c027033495"
 
 [[r2_buckets]]
 binding = "FOTO"
